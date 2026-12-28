@@ -1,0 +1,10 @@
+name: hii
+  on:
+    pull_request:
+      branch: main
+  jobs:
+    reply: hii
+    runs-on: ubuntu-latest
+  steps:
+    - name: say hii
+    run: echo "hii"
