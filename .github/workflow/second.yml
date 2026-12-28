@@ -1,0 +1,9 @@
+name: making new projects
+  on:
+    push:
+      jobs: 
+        make-new-jobs:
+        runs-on: ubuntu-latest
+        steps:
+          - name: making new jobs
+          run: mkdir newjobs
